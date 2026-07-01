@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNINFOSYS</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="bg-white text-gray-800 scroll-smooth">
+
+    <!-- ================= NAVBAR START ================= -->
+    <nav class="bg-black/80 backdrop-blur-md fixed w-full z-50 shadow-lg">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-10">
+
+            <div class="flex justify-between items-center py-4">
+
+                <!-- Logo -->
+                <h1 class="text-3xl font-bold text-pink-500">
+                    PNINFOSYS
+                </h1>
+
+                <!-- Desktop Menu -->
+                <ul class="hidden md:flex gap-8 text-white font-semibold">
+                    <li><a class='hover:text-pink-500 duration-300' href='/index.html'>Home</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/about.html'>About</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/services.html'>Services</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/course.html'>Courses</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/contact.html'>Contact</a></li>
+                </ul>
+
+                <!-- Mobile Button -->
+                <button id="menu-btn" class="md:hidden text-white text-3xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-5">
+
+                <ul class="flex flex-col gap-4 text-white font-semibold text-center">
+                    <li><a href='/'>Home</a></li>
+                    <li><a href='/about'>About</a></li>
+                    <li><a href='/services'>Services</a></li>
+                    <li><a href='/course'>Courses</a></li>
+                    <li><a href='/contact'>Contact</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <!-- ================= NAVBAR END ================= -->
+
+
+    <!-- ================= HERO SECTION START ================= -->
+    <section
+        class="h-screen bg-cover bg-center flex items-center justify-center text-center px-5"
+        style="
+        background-image:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400');
+    ">
+
+        <div>
+
+            <h1 class="text-4xl md:text-7xl font-bold text-white leading-tight">
+                Learn <span class="text-pink-500">MERN Stack</span><br>
+                With PNINFOSYS
+            </h1>
+
+            <p class="text-gray-300 mt-6 max-w-2xl mx-auto text-lg md:text-xl">
+                Professional IT Training Institute for Web Development,
+                Python, Data Analytics and Modern Technologies.
+            </p>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-5">
+
+                <button
+                    class="bg-pink-600 hover:bg-pink-700 text-white px-7 py-3 rounded-lg text-lg duration-300">
+                    Get Started
+                </button>
+
+                <button
+                    class="border border-white text-white hover:bg-white hover:text-black px-7 py-3 rounded-lg text-lg duration-300">
+                    Explore Courses
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= HERO SECTION END ================= -->
+
+
+    <!-- ================= ABOUT SECTION START ================= -->
+    <section class="py-20 px-5 lg:px-10">
+
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+
+            <!-- Image -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200"
+                    class="rounded-2xl shadow-2xl w-full">
+            </div>
+
+            <!-- Content -->
+            <div>
+
+                <h4 class="text-pink-600 font-semibold text-xl">
+                    ABOUT US
+                </h4>
+
+                <h2 class="text-4xl md:text-5xl font-bold mt-3 leading-tight">
+                    We Build Future Developers
+                </h2>
+
+                <p class="text-gray-600 mt-6 leading-8">
+                    PNINFOSYS provides industry-ready training in MERN Stack,
+                    Python Development, Data Analytics, and Full Stack Web
+                    Development. We focus on practical learning and live projects.
+                </p>
+
+                <div class="grid grid-cols-2 gap-5 mt-8">
+
+                    <div class="bg-pink-100 p-5 rounded-xl text-center">
+                        <h3 class="text-3xl font-bold text-pink-600">500+</h3>
+                        <p class="mt-2">Students</p>
+                    </div>
+
+                    <div class="bg-black text-white p-5 rounded-xl text-center">
+                        <h3 class="text-3xl font-bold">20+</h3>
+                        <p class="mt-2">Courses</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= ABOUT SECTION END ================= -->
+
+
+    <!-- ================= SERVICES SECTION START ================= -->
+    <section class="py-20 px-5 lg:px-10 bg-gray-100">
+
+        <div class="text-center">
+
+            <h4 class="text-pink-600 font-semibold text-xl">
+                OUR SERVICES
+            </h4>
+
+            <h2 class="text-4xl md:text-5xl font-bold mt-3">
+                What We Provide
+            </h2>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-14">
+
+            <!-- Card -->
+            <div
+                class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-3 duration-300">
+
+                <i class="fa-solid fa-code text-5xl text-pink-600"></i>
+
+                <h3 class="text-2xl font-bold mt-6">
+                    Web Development
+                </h3>
+
+                <p class="text-gray-600 mt-4 leading-7">
+                    Modern responsive websites using HTML, CSS,
+                    JavaScript, React and Node.js.
+                </p>
+
+            </div>
+
+            <!-- Card -->
+            <div
+                class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-3 duration-300">
+
+                <i class="fa-solid fa-laptop-code text-5xl text-pink-600"></i>
+
+                <h3 class="text-2xl font-bold mt-6">
+                    MERN Stack
+                </h3>
+
+                <p class="text-gray-600 mt-4 leading-7">
+                    Complete full stack development with MongoDB,
+                    Express.js, React.js and Node.js.
+                </p>
+
+            </div>
+
+            <!-- Card -->
+            <div
+                class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-3 duration-300">
+
+                <i class="fa-solid fa-chart-line text-5xl text-pink-600"></i>
+
+                <h3 class="text-2xl font-bold mt-6">
+                    Data Analytics
+                </h3>
+
+                <p class="text-gray-600 mt-4 leading-7">
+                    Learn Python, Pandas, NumPy, Matplotlib,
+                    Power BI and real-world analytics.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= SERVICES SECTION END ================= -->
+
+
+    <!-- ================= COURSES SECTION START ================= -->
+    <section class="py-20 px-5 lg:px-10">
+
+        <div class="text-center">
+
+            <h4 class="text-pink-600 font-semibold text-xl">
+                POPULAR COURSES
+            </h4>
+
+            <h2 class="text-4xl md:text-5xl font-bold mt-3">
+                Explore Our Courses
+            </h2>
+
+        </div>
+
+        <!-- Course Cards -->
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-14">
+
+            <!-- Card -->
+            <div class="rounded-2xl overflow-hidden shadow-xl group">
+
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200"
+                    class="h-60 w-full object-cover group-hover:scale-110 duration-500">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold">
+                        MERN Stack
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Become a full stack web developer with live projects.
+                    </p>
+
+                    <button
+                        class="mt-5 bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700">
+                        Enroll Now
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Card -->
+            <div class="rounded-2xl overflow-hidden shadow-xl group">
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200"
+                    class="h-60 w-full object-cover group-hover:scale-110 duration-500">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold">
+                        Python
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Learn Python from beginner to advanced level.
+                    </p>
+
+                    <button
+                        class="mt-5 bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700">
+                        Enroll Now
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Card -->
+            <div class="rounded-2xl overflow-hidden shadow-xl group">
+
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200"
+                    class="h-60 w-full object-cover group-hover:scale-110 duration-500">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold">
+                        Data Analytics
+                    </h3>
+
+                    <p class="text-gray-600 mt-3">
+                        Analyze real-world data using modern tools.
+                    </p>
+
+                    <button
+                        class="mt-5 bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700">
+                        Enroll Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= COURSES SECTION END ================= -->
+
+
+    <!-- ================= FOOTER START ================= -->
+    <footer class="bg-black text-white pt-16">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-10 grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-14">
+
+            <!-- About -->
+            <div>
+
+                <h2 class="text-3xl font-bold text-pink-500">
+                    PNINFOSYS
+                </h2>
+
+                <p class="text-gray-400 mt-5 leading-7">
+                    PNINFOSYS is a leading IT training institute
+                    providing industry-ready skills and live project training.
+                </p>
+
+            </div>
+
+            <!-- Links -->
+            <div>
+
+                <h3 class="text-2xl font-bold mb-5">
+                    Quick Links
+                </h3>
+
+                <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-pink-500">Home</a></li>
+                    <li><a href="#" class="hover:text-pink-500">About</a></li>
+                    <li><a href="#" class="hover:text-pink-500">Services</a></li>
+                    <li><a href="#" class="hover:text-pink-500">Courses</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Services -->
+            <div>
+
+                <h3 class="text-2xl font-bold mb-5">
+                    Services
+                </h3>
+
+                <ul class="space-y-3 text-gray-400">
+                    <li>Web Development</li>
+                    <li>MERN Stack</li>
+                    <li>Python</li>
+                    <li>Data Analytics</li>
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+            <div>
+
+                <h3 class="text-2xl font-bold mb-5">
+                    Contact
+                </h3>
+
+                <p class="text-gray-400 mb-3">
+                    <i class="fa-solid fa-location-dot text-pink-500"></i>
+                    Gwalior, India
+                </p>
+
+                <p class="text-gray-400 mb-3">
+                    <i class="fa-solid fa-phone text-pink-500"></i>
+                    +91 9876543210
+                </p>
+
+                <p class="text-gray-400">
+                    <i class="fa-solid fa-envelope text-pink-500"></i>
+                    info@pninfosys.com
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="border-t border-gray-800 py-5 text-center text-gray-500 text-sm">
+            © 2026 PNINFOSYS. All Rights Reserved.
+        </div>
+
+    </footer>
+    <!-- ================= FOOTER END ================= -->
+
+
+    <!-- JavaScript -->
+    <script>
+
+        // Mobile Menu
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>

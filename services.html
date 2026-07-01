@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - PNINFOSYS</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- ================= NAVBAR START ================= -->
+   <nav class="bg-black/80 backdrop-blur-md fixed w-full z-50 shadow-lg">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-10">
+
+            <div class="flex justify-between items-center py-4">
+
+                <!-- Logo -->
+                <h1 class="text-3xl font-bold text-pink-500">
+                    PNINFOSYS
+                </h1>
+
+                <!-- Desktop Menu -->
+                <ul class="hidden md:flex gap-8 text-white font-semibold">
+                    <li><a class='hover:text-pink-500 duration-300' href='/index.html'>Home</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/about.html'>About</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/services.html'>Services</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/course.html'>Courses</a></li>
+                    <li><a class='hover:text-pink-500 duration-300' href='/contact.html'>Contact</a></li>
+                </ul>
+
+                <!-- Mobile Button -->
+                <button id="menu-btn" class="md:hidden text-white text-3xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-5">
+
+                <ul class="flex flex-col gap-4 text-white font-semibold text-center">
+                    <li><a href='/'>Home</a></li>
+                    <li><a href='/about'>About</a></li>
+                    <li><a href='/services'>Services</a></li>
+                    <li><a href='/course'>Courses</a></li>
+                    <li><a href='/contact'>Contact</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <!-- ================= NAVBAR END ================= -->
+
+
+    <!-- ================= PAGE BANNER START ================= -->
+    <section
+        class="h-[350px] md:h-[450px] bg-cover bg-center flex items-center justify-center relative"
+        style="
+        background-image:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1400');
+    ">
+
+        <div class="text-center text-white px-5">
+
+            <h1 class="text-4xl md:text-6xl font-bold">
+                Our Services
+            </h1>
+
+            <p class="mt-5 text-lg md:text-2xl text-gray-300">
+                We Provide Professional IT Services & Training
+            </p>
+
+        </div>
+
+    </section>
+    <!-- ================= PAGE BANNER END ================= -->
+
+
+    <!-- ================= SERVICES SECTION START ================= -->
+    <section class="py-20 px-5 lg:px-10 bg-white">
+
+        <!-- Heading -->
+        <div class="text-center">
+
+            <h4 class="text-pink-600 font-semibold text-xl uppercase tracking-widest">
+                What We Do
+            </h4>
+
+            <h2 class="text-4xl md:text-5xl font-bold mt-3">
+                Our Professional Services
+            </h2>
+
+            <p class="text-gray-600 mt-5 max-w-3xl mx-auto leading-8">
+                We provide industry-ready training and modern development services
+                using the latest technologies and real-world projects.
+            </p>
+
+        </div>
+
+
+        <!-- Service Cards -->
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Card -->
+            <div
+                class="bg-white border border-gray-200 p-8 rounded-3xl shadow-lg hover:bg-pink-600 hover:text-white duration-500 group">
+
+                <div
+                    class="w-20 h-20 rounded-2xl bg-pink-100 flex items-center justify-center group-hover:bg-white duration-500">
+
+                    <i class="fa-solid fa-code text-4xl text-pink-600"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold mt-6">
+                    Web Development
+                </h3>
+
+                <p class="mt-5 leading-8 text-gray-600 group-hover:text-white">
+                    Responsive and modern websites using HTML, CSS,
+                    JavaScript, React.js and Node.js.
+                </p>
+
+                <button
+                    class="mt-6 border border-pink-600 text-pink-600 group-hover:bg-white group-hover:text-pink-600 px-6 py-3 rounded-xl duration-300">
+                    Read More
+                </button>
+
+            </div>
+
+
+            <!-- Card -->
+            <div
+                class="bg-white border border-gray-200 p-8 rounded-3xl shadow-lg hover:bg-pink-600 hover:text-white duration-500 group">
+
+                <div
+                    class="w-20 h-20 rounded-2xl bg-pink-100 flex items-center justify-center group-hover:bg-white duration-500">
+
+                    <i class="fa-solid fa-laptop-code text-4xl text-pink-600"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold mt-6">
+                    MERN Stack
+                </h3>
+
+                <p class="mt-5 leading-8 text-gray-600 group-hover:text-white">
+                    Full stack development training with MongoDB,
+                    Express.js, React.js and Node.js.
+                </p>
+
+                <button
+                    class="mt-6 border border-pink-600 text-pink-600 group-hover:bg-white group-hover:text-pink-600 px-6 py-3 rounded-xl duration-300">
+                    Read More
+                </button>
+
+            </div>
+
+
+            <!-- Card -->
+            <div
+                class="bg-white border border-gray-200 p-8 rounded-3xl shadow-lg hover:bg-pink-600 hover:text-white duration-500 group">
+
+                <div
+                    class="w-20 h-20 rounded-2xl bg-pink-100 flex items-center justify-center group-hover:bg-white duration-500">
+
+                    <i class="fa-solid fa-chart-line text-4xl text-pink-600"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold mt-6">
+                    Data Analytics
+                </h3>
+
+                <p class="mt-5 leading-8 text-gray-600 group-hover:text-white">
+                    Learn Python, Pandas, NumPy, Power BI and
+                    real-world analytics projects.
+                </p>
+
+                <button
+                    class="mt-6 border border-pink-600 text-pink-600 group-hover:bg-white group-hover:text-pink-600 px-6 py-3 rounded-xl duration-300">
+                    Read More
+                </button>
+
+            </div>
+
+
+            <!-- Card -->
+            <div
+                class="bg-white border border-gray-200 p-8 rounded-3xl shadow-lg hover:bg-pink-600 hover:text-white duration-500 group">
+
+                <div
+                    class="w-20 h-20 rounded-2xl bg-pink-100 flex items-center justify-center group-hover:bg-white duration-500">
+
+                    <i class="fa-solid fa-mobile-screen text-4xl text-pink-600"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold mt-6">
+                    App Development
+                </h3>
+
+                <p class="mt-5 leading-8 text-gray-600 group-hover:text-white">
+                    Build modern Android and cross-platform mobile applications.
+                </p>
+
+                <button
+                    class="mt-6 border border-pink-600 text-pink-600 group-hover:bg-white group-hover:text-pink-600 px-6 py-3 rounded-xl duration-300">
+                    Read More
+                </button>
+
+            </div>
+
+
+            <!-- Card -->
+            <div
+                class="bg-white border border-gray-200 p-8 rounded-3xl shadow-lg hover:bg-pink-600 hover:text-white duration-500 group">
+
+                <div
+                    class="w-20 h-20 rounded-2xl bg-pink-100 flex items-center justify-center group-hover:bg-white duration-500">
+
+                    <i class="fa-solid fa-palette text-4xl text-pink-600"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold mt-6">
+                    UI/UX Design
+                </h3>
+
+                <p class="mt-5 leading-8 text-gray-600 group-hover:text-white">
+                    Creative and user-friendly interface designs with modern trends.
+                </p>
+
+                <button
+                    class="mt-6 border border-pink-600 text-pink-600 group-hover:bg-white group-hover:text-pink-600 px-6 py-3 rounded-xl duration-300">
+                    Read More
+                </button>
+
+            </div>
+
+
+            <!-- Card -->
+            <div
+                class="bg-white border border-gray-200 p-8 rounded-3xl shadow-lg hover:bg-pink-600 hover:text-white duration-500 group">
+
+                <div
+                    class="w-20 h-20 rounded-2xl bg-pink-100 flex items-center justify-center group-hover:bg-white duration-500">
+
+                    <i class="fa-solid fa-cloud text-4xl text-pink-600"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold mt-6">
+                    Cloud Services
+                </h3>
+
+                <p class="mt-5 leading-8 text-gray-600 group-hover:text-white">
+                    Cloud deployment, hosting, database management and DevOps solutions.
+                </p>
+
+                <button
+                    class="mt-6 border border-pink-600 text-pink-600 group-hover:bg-white group-hover:text-pink-600 px-6 py-3 rounded-xl duration-300">
+                    Read More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= SERVICES SECTION END ================= -->
+
+
+    <!-- ================= FOOTER START ================= -->
+    <footer class="bg-black text-white pt-16">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-10 grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-14">
+
+            <!-- About -->
+            <div>
+
+                <h2 class="text-3xl font-bold text-pink-500">
+                    PNINFOSYS
+                </h2>
+
+                <p class="text-gray-400 mt-5 leading-7">
+                    PNINFOSYS is a leading IT training institute
+                    providing industry-ready skills and live project training.
+                </p>
+
+            </div>
+
+            <!-- Links -->
+            <div>
+
+                <h3 class="text-2xl font-bold mb-5">
+                    Quick Links
+                </h3>
+
+                <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-pink-500">Home</a></li>
+                    <li><a href="#" class="hover:text-pink-500">About</a></li>
+                    <li><a href="#" class="hover:text-pink-500">Services</a></li>
+                    <li><a href="#" class="hover:text-pink-500">Courses</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Services -->
+            <div>
+
+                <h3 class="text-2xl font-bold mb-5">
+                    Services
+                </h3>
+
+                <ul class="space-y-3 text-gray-400">
+                    <li>Web Development</li>
+                    <li>MERN Stack</li>
+                    <li>Python</li>
+                    <li>Data Analytics</li>
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+            <div>
+
+                <h3 class="text-2xl font-bold mb-5">
+                    Contact
+                </h3>
+
+                <p class="text-gray-400 mb-3">
+                    <i class="fa-solid fa-location-dot text-pink-500"></i>
+                    Gwalior, India
+                </p>
+
+                <p class="text-gray-400 mb-3">
+                    <i class="fa-solid fa-phone text-pink-500"></i>
+                    +91 9876543210
+                </p>
+
+                <p class="text-gray-400">
+                    <i class="fa-solid fa-envelope text-pink-500"></i>
+                    info@pninfosys.com
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="border-t border-gray-800 py-5 text-center text-gray-500 text-sm">
+            © 2026 PNINFOSYS. All Rights Reserved.
+        </div>
+
+    </footer>
+    <!-- ================= FOOTER END ================= -->
+
+
+    <!-- JavaScript -->
+    <script>
+
+        // Mobile Menu
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>
